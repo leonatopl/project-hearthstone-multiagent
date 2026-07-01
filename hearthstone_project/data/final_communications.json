@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "orchestrated_by": "Project_Hearthstone_Orchestrator",
+    "timestamp": "2026-07-01T13:40:21.481629",
+    "records_processed": 3
+  },
+  "communications": [
+    {
+      "alumnus": {
+        "Name": "Alex Vance",
+        "Email": "alex@example.com",
+        "Location": "Dallas-Plano",
+        "Industry": "Technology",
+        "RSVP_Status": "Yes",
+        "Special_Notes": "Wants to discuss AI agents"
+      },
+      "raw_draft": "Dear Alex Vance,\n\nAs we prepare for the upcoming Hearthstone Alumni Gathering in Dallas-Plano, we are particularly excited about the sessions discussing the intersection of AI agents and the Technology landscape. Given your active interest in AI agents, we would love to schedule a dedicated segment for you to share your insights.\n\nWe look forward to reconnecting and fostering meaningful collaborations.\n\nWarm regards,\nHearthstone Executive Committee",
+      "sanitized_draft": "Dear Alex Vance,\n\nAs we prepare for the upcoming Hearthstone Alumni Gathering in Dallas-Plano, we are particularly excited about the sessions discussing the intersection of AI agents and the Technology landscape. Given your active interest in AI agents, we would love to schedule a dedicated segment for you to share your insights.\n\nWe look forward to reconnecting and fostering meaningful collaborations.\n\nWarm regards,\nHearthstone Executive Committee",
+      "is_safe": true,
+      "violations_found": []
+    },
+    {
+      "alumnus": {
+        "Name": "Kenji Tanaka",
+        "Email": "kenji@example.com",
+        "Location": "Tokyo",
+        "Industry": "Supply Chain",
+        "RSVP_Status": "Maybe",
+        "Special_Notes": "Needs confirmation on time zone"
+      },
+      "raw_draft": "Dear Kenji Tanaka,\n\nWe are finalizing the schedule for the Hearthstone Alumni Gathering in Tokyo. As we coordinate across time zones, we want to confirm the session timings work best for you. Your perspective from the Supply Chain sector will be incredibly valuable to the group.\n\nWe look forward to reconnecting and fostering meaningful collaborations.\n\nWarm regards,\nHearthstone Executive Committee",
+      "sanitized_draft": "Dear Kenji Tanaka,\n\nWe are finalizing the schedule for the Hearthstone Alumni Gathering in Tokyo. As we coordinate across time zones, we want to confirm the session timings work best for you. Your perspective from the Supply Chain sector will be incredibly valuable to the group.\n\nWe look forward to reconnecting and fostering meaningful collaborations.\n\nWarm regards,\nHearthstone Executive Committee",
+      "is_safe": true,
+      "violations_found": []
+    },
+    {
+      "alumnus": {
+        "Name": "Emily Chen",
+        "Email": "emily@example.com",
+        "Location": "London",
+        "Industry": "Data Science",
+        "RSVP_Status": "Yes",
+        "Special_Notes": "Bringing a guest"
+      },
+      "raw_draft": "Dear Emily Chen,\n\nWe are delighted to hear you will be joining us for the Hearthstone Alumni Gathering in London! We have noted that you will be bringing a guest, and we are preparing the necessary arrangements for both of you to enjoy a wonderful evening of high-level networking and discussions in the field of Data Science.\n\nWe look forward to reconnecting and fostering meaningful collaborations.\n\nWarm regards,\nHearthstone Executive Committee",
+      "sanitized_draft": "Dear Emily Chen,\n\nWe are delighted to hear you will be joining us for the Hearthstone Alumni Gathering in London! We have noted that you will be bringing a guest, and we are preparing the necessary arrangements for both of you to enjoy a wonderful evening of high-level networking and discussions in the field of Data Science.\n\nWe look forward to reconnecting and fostering meaningful collaborations.\n\nWarm regards,\nHearthstone Executive Committee",
+      "is_safe": true,
+      "violations_found": []
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+name: "hearthstone-cli-project"
+acli_version: "0.5.0"
+agent_directory: "app"
+region: "us-east1"
+base_template: "adk_a2a"
+generated_at: "2026-06-29T19:36:42.047191+00:00"
+language: "python"
+create_params:
+  deployment_target: "none"
+  session_type: "in_memory"
+  cicd_runner: "skip"
+  include_data_ingestion: false
+  is_a2a: true
+  datastore: "none"
+  agent_guidance_filename: "GEMINI.md"
+pipelines:
+  hearthstone_pipeline:
+    type: "sequential"
+    tasks:
+      - name: "DataSync"
+        description: "Reads active attendees from data/alumni_list.csv (RSVP 'Yes' or 'Maybe')."
+      - name: "ContentGen"
+        description: "Generates a professional, personalized email draft for each attendee."
+      - name: "SecurityGate"
+        description: "Evaluates the drafts to ensure no privacy metadata leaks."
